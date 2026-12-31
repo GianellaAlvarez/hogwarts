@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+<title>Hogwarts | Una aventura para Clara</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div id="stars"></div>
+<div id="magic"></div>
+
+<!-- CARTA DE ADMISIÓN -->
+
+<div class="intro" id="intro">
+
+    <div class="label">MINISTERIO DE MAGIA · HOGWARTS</div>
+
+    <div class="envelope">
+        <div class="seal">H</div>
+    </div>
+
+    <h1>Querida Clara...</h1>
+
+    <p>Tenemos una carta que entregarte.</p>
+
+    <button class="main-button" id="open">
+        ABRIR CARTA ✦
+    </button>
+
+</div>
+
+<!-- MENÚ -->
+
+<nav>
+    <div class="nav-logo">HOGWARTS ✦</div>
+
+    <div class="nav-links">
+        <a href="#inicio">INICIO</a>
+        <a href="#casa">CASA</a>
+        <a href="#personajes">PERSONAJES</a>
+        <a href="#quiz">TRIVIA</a>
+        <a href="#final">FINAL</a>
+    </div>
+</nav>
+
+<!-- PORTADA -->
+
+<header class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <img class="hero-crest"
+src="./escudo.png"
+alt="Escudo de Hogwarts - Cuatro Casas">
+
+        <div class="label">ESCUELA DE MAGIA Y HECHICERÍA</div>
+
+        <h1>Clara</h1>
+
+        <h2>Tu aventura en Hogwarts comienza aquí.</h2>
+
+        <div class="divider"></div>
+
+        <p>
+            Algunas cartas cambian la vida.
+            <br>
+            Algunas aventuras nunca se olvidan.
+            <br><br>
+            Y algunas personas merecen un poquito de magia.
+        </p>
+
+        <div class="scroll">DESLIZA PARA CONTINUAR ↓</div>
+
+    </div>
+</header>
+
+<!-- GRAN COMEDOR -->
+
+<section class="great-hall">
+
+    <div class="inner reveal">
+
+        <div class="label">✦ PRIMER DESTINO ✦</div>
+
+        <h2 class="title">El Gran Comedor</h2>
+
+        <p class="text">
+            Bienvenida a Hogwarts.
+            <br><br>
+            Este es uno de los lugares más especiales
+            del castillo. Aquí se reúnen los estudiantes,
+            se celebran los grandes banquetes y las
+            cuatro casas comparten sus aventuras.
+            <br><br>
+            Mira hacia arriba...
+            ¡Las velas no necesitan candelabros!
+        </p>
+
+        <div class="candles">
+            <span>🕯️</span>
+            <span>🕯️</span>
+            <span>🕯️</span>
+            <span>🕯️</span>
+        </div>
+
+        <img class="hall-image"
+        src="https://sev.h-cdn.co/assets/17/27/768x576/1499270924-hogwarts-dining-hall-1499096223_1.jpg"
+        alt="El Gran Comedor de Hogwarts">
+
+        <p class="text">
+            Un lugar donde cada comida puede convertirse
+            en una historia y cada noche guarda una sorpresa.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SOMBRERO -->
+
+<section class="sorting-section" id="casa">
+
+    <div class="inner reveal">
+
+        <div class="label">✦ CEREMONIA DE SELECCIÓN ✦</div>
+
+        <h2 class="title">El Sombrero Seleccionador</h2>
+
+        <p class="text">
+            Ha llegado uno de los momentos más importantes
+            de tu visita.
+            <br><br>
+            El sombrero ha seleccionado a miles de estudiantes
+            a lo largo de los años. Ahora quiere conocerte.
+        </p>
+
+        <div class="hat-box">
+
+            <img id="hat"
+            class="hat-image"
+            src="https://i0.wp.com/byspeed.com.br/wp-content/uploads/2024/02/Chapeu-Seletor-A-Reliquia-Antiga-que-Molda-Destinos-em-Hogwarts.jpg?fit=960%2C540&ssl=1"
+            alt="Sombrero Seleccionador"
+            onclick="sortingHat()">
+
+            <div class="hat-hint" id="hatHint">
+                Pulsa el sombrero para comenzar...
+            </div>
+
+            <button class="main-button" id="sortButton">
+                ¡COMENZAR SELECCIÓN!
+            </button>
+
+            <div class="house-result" id="houseResult">
+
+                <img class="house-crest"
+                src="https://images.squarespace-cdn.com/content/v1/5ec1582619eb48129f44234d/1590470094487-7022N3C2GSFHESBNC7RB/HP8038C.png"
+                alt="Escudo de Hufflepuff">
+
+                <h3>¡HUFFLEPUFF!</h3>
+
+                <div class="divider"></div>
+
+                <p>
+                    ¡Bienvenida a Hufflepuff, Clara!
+                    <br><br>
+                    La casa de Helga Hufflepuff.
+                    Un lugar donde la lealtad, la paciencia,
+                    la honestidad y la bondad son valores
+                    que siempre tienen un lugar especial.
+                    <br><br>
+                    Su símbolo es el tejón y sus colores
+                    son el amarillo y el negro.
+                    <br><br>
+                    El sombrero ha hablado.
+                    ¡Ya tienes tu casa!
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SALA COMÚN -->
+
+<section class="common-room">
+
+    <div class="inner reveal">
+
+        <div class="label">✦ HUFFLEPUFF ✦</div>
+
+        <h2 class="title">Tu nueva sala común</h2>
+
+        <p class="text">
+            Ahora que ya perteneces a una casa,
+            es hora de descubrir tu rincón en Hogwarts.
+            <br><br>
+            La sala común de Hufflepuff está cerca
+            de las cocinas del castillo, en una zona
+            acogedora, llena de plantas y tonos cálidos.
+        </p>
+
+        <div class="room-panel">
+
+            <img class="house-crest"
+            src="https://images.squarespace-cdn.com/content/v1/5ec1582619eb48129f44234d/1590470094487-7022N3C2GSFHESBNC7RB/HP8038C.png"
+            alt="Emblema Hufflepuff">
+
+            <h3>La casa de los leales</h3>
+
+            <p class="text">
+                Un lugar tranquilo donde siempre hay
+                espacio para descansar, compartir algo
+                rico y disfrutar de la compañía.
+            </p>
+
+            <div class="room-details">
+
+                <div class="room-detail">
+                    <strong>EMBLEMA</strong>
+                    <span>El tejón</span>
+                </div>
+
+                <div class="room-detail">
+                    <strong>COLORES</strong>
+                    <span>Amarillo y negro</span>
+                </div>
+
+                <div class="room-detail">
+                    <strong>FUNDADORA</strong>
+                    <span>Helga Hufflepuff</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PERSONAJES -->
+
+<section class="characters-section" id="personajes">
+
+    <div class="inner reveal">
+
+        <div class="label">✦ ARCHIVOS DEL MUNDO MÁGICO ✦</div>
+
+        <h2 class="title">Personajes inolvidables</h2>
+
+        <p class="text">
+            Hogwarts está lleno de personajes extraordinarios.
+            Pero hay dos archivos confidenciales sellados con magia.
+            <br><br>
+            ¿Te atreves a descubrir quiénes se esconden detrás?
+        </p>
+
+        <div class="characters">
+
+            <div class="character" onclick="flipCharacter(this)">
+
+                <div class="character-inner">
+
+                    <div class="character-face character-front">
+
+                        <div class="character-mystery">
+                            <span class="mystery-icon">?</span>
+                            <span class="mystery-tag">ARCHIVO CLASIFICADO</span>
+                        </div>
+
+                        <h3>Personaje Secreto I</h3>
+
+                        <small>PULSA PARA DESCUBRIR QUIÉN ES ✦</small>
+
+                    </div>
+
+                    <div class="character-face character-back">
+
+                        <img
+                        src="https://imgix.bustle.com/rehost/2016/9/13/2d43cd66-1249-4fb0-b832-3f84d8b0107a.jpg?crop=faces&fit=crop&fm=jpg&h=900&w=1200"
+                        alt="Sirius Black">
+
+                        <h3>Sirius Black</h3>
+
+                        <p>
+                            Un hombre rebelde, valiente y
+                            profundamente leal.
+                            Su historia está marcada por
+                            la amistad, la libertad y el amor
+                            hacia su verdadera familia.
+                        </p>
+
+                        <small>EL MERODEADOR</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="character" onclick="flipCharacter(this)">
+
+                <div class="character-inner">
+
+                    <div class="character-face character-front">
+
+                        <div class="character-mystery">
+                            <span class="mystery-icon">?</span>
+                            <span class="mystery-tag">ARCHIVO CLASIFICADO</span>
+                        </div>
+
+                        <h3>Personaje Secreto II</h3>
+
+                        <small>PULSA PARA DESCUBRIR QUIÉN ES ✦</small>
+
+                    </div>
+
+                    <div class="character-face character-back">
+
+                        <img
+                        src="https://wallpapercat.com/w/full/8/a/b/250758-1536x2048-iphone-hd-luna-lovegood-wallpaper.jpg"
+                        alt="Luna Lovegood">
+
+                        <h3>Luna Lovegood</h3>
+
+                        <p>
+                            Una bruja diferente, soñadora
+                            y con una forma única de ver
+                            el mundo.
+                            Demuestra que nunca debemos perder
+                            nuestra imaginación.
+                        </p>
+
+                        <small>LA SOÑADORA</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <p style="color:var(--gold);margin-top:25px;font-size:19px;font-style:italic">
+            ✨ Pulsa los archivos secretos para revelar su identidad.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- DOBBY -->
+
+<section class="dobby-section">
+
+    <div class="inner reveal">
+
+        <div class="label">✦ UNA VISITA INESPERADA ✦</div>
+
+        <h2 class="title">¡Dobby ha venido a verte!</h2>
+
+        <p class="text">
+            Parece que alguien ha escuchado que hoy
+            es un día especial...
+        </p>
+
+        <div class="dobby-card">
+
+            <img
+            src="https://contentful.harrypotter.com/usf1vwtuqyxm/63ucZfqDioo6Q24Oqm20EY/1ea073cc813a8598b44fe6925912d715/Dobby_WB_F2_DobbyAndHarryInHospitalWing_Still_080615_Land.jpg?f=top&fit=fill&w=1200"
+            alt="Dobby">
+
+            <div>
+
+                <h3>¡Hola, Clara!</h3>
+
+                <p>
+                    Dobby ha venido desde muy lejos
+                    para dejarte un pequeño mensaje.
+                    <br><br>
+                    Aunque parece que está un poquito
+                    nervioso...
+                </p>
+
+                <button class="main-button" onclick="dobbyMessage()">
+                    DESCUBRIR MENSAJE
+                </button>
+
+                <div class="dobby-message" id="dobbyMessage">
+                    ¡Dobby es libre!
+                    <br><br>
+                    Y hoy quiere desearte un cumpleaños
+                    maravilloso. ¡Que tengas un día
+                    lleno de magia, Clara!
+                    <br><br>
+                    Dobby está muy feliz por ti. 💛
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TRIVIA DE HOGWARTS -->
+
+<section class="quiz-section" id="quiz">
+
+    <div class="inner reveal">
+
+        <div class="label">✦ DESAFÍO DE CONOCIMIENTOS ✦</div>
+
+        <h2 class="title">La trivia de Hogwarts</h2>
+
+        <p class="text">
+            ¿Cuánto sabes del mundo mágico, Clara?
+            <br><br>
+            Elige tu nivel y demuestra que tienes lo necesario
+            para superar este pequeño desafío. Cada nivel tiene
+            diez preguntas distintas. ¡Mucha suerte!
+        </p>
+
+        <div class="quiz-levels" id="quizLevels">
+            <button class="level-card" onclick="startQuiz('facil')">
+                <span class="level-icon">🪄</span>
+                <span class="level-name">Fácil</span>
+                <span class="level-description">Un paseo por los conceptos básicos del mundo mágico.</span>
+                <span class="level-count">10 PREGUNTAS</span>
+            </button>
+            <button class="level-card" onclick="startQuiz('medio')">
+                <span class="level-icon">📚</span>
+                <span class="level-name">Medio</span>
+                <span class="level-description">Un reto para quienes conocen bien Hogwarts.</span>
+                <span class="level-count">10 PREGUNTAS</span>
+            </button>
+            <button class="level-card" onclick="startQuiz('dificil')">
+                <span class="level-icon">⚡</span>
+                <span class="level-name">Difícil</span>
+                <span class="level-description">Detalles mágicos para auténticos expertos.</span>
+                <span class="level-count">10 PREGUNTAS</span>
+            </button>
+        </div>
+
+        <div class="quiz-panel" id="quizPanel" aria-live="polite">
+            <div class="quiz-topline">
+                <span id="quizLevelLabel">NIVEL</span>
+                <span id="quizProgressText">PREGUNTA 1 DE 10</span>
+            </div>
+            <div class="quiz-progress"><div id="quizProgress"></div></div>
+            <div class="quiz-question-number" id="quizQuestionNumber">PREGUNTA 01</div>
+            <h3 class="quiz-question" id="quizQuestion"></h3>
+            <div class="quiz-answers" id="quizAnswers"></div>
+            <div class="quiz-feedback" id="quizFeedback"></div>
+            <div class="quiz-controls">
+                <span class="quiz-score" id="quizScore">ACIERTOS: 0</span>
+                <button class="main-button quiz-next" id="quizNext" onclick="nextQuestion()" disabled>
+                    SIGUIENTE ✦
+                </button>
+            </div>
+        </div>
+
+        <div class="quiz-result" id="quizResult" aria-live="polite">
+            <div class="result-sparkle">✧</div>
+            <div class="label">✦ DESAFÍO COMPLETADO ✦</div>
+            <h3 id="quizResultTitle">¡Bien hecho, Clara!</h3>
+            <p id="quizResultText"></p>
+            <div class="result-score" id="quizResultScore"></div>
+            <div class="quiz-result-actions">
+                <button class="main-button" onclick="restartQuiz()">VOLVER A JUGAR</button>
+                <button class="quiz-secondary" onclick="changeQuizLevel()">CAMBIAR DE NIVEL</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FINAL -->
+
+<section class="final-section" id="final">
+
+    <div class="final-card reveal">
+
+        <div style="font-size:45px">✨</div>
+
+        <div class="label">✦ FIN DE LA VISITA ✦</div>
+
+        <h2>¡Feliz cumpleaños, Clara!</h2>
+
+        <p>
+            Y así termina esta pequeña aventura por Hogwarts.
+            <br><br>
+            Ojalá este nuevo año esté lleno de momentos
+            inolvidables, personas maravillosas,
+            nuevas aventuras y muchas razones para sonreír.
+            <br><br>
+            Que nunca te falten sueños que perseguir,
+            historias que descubrir y un poquito de magia
+            en cada uno de tus días.
+            <br><br>
+            Porque, al fin y al cabo, la magia también
+            está en las pequeñas cosas.
+        </p>
+
+        <div class="divider"></div>
+
+        <div class="signature">
+            Con mucho cariño. 💛
+        </div>
+
+        <div style="margin-top:30px">
+            <button class="main-button" onclick="backToTop()">
+                VOLVER A HOGWARTS ↑
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    Una pequeña aventura creada especialmente para Clara.
+    <br>
+    <span>✦ ALWAYS ✦</span>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
